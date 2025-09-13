@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ Accordion</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #4c45453f;
+      height: 100vh;
+      display: flex;
+      justify-content: center;   
+      align-items: center;      
+      margin: 0;
+    }
+
+    .faq-container {
+      width: 650px;
+      background: #fff;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      border-radius: 12px;   
+      overflow: hidden;    
+    }
+
+    .faq-item {
+      border-bottom: 2px solid #ddd;
+      position: relative;
+    }
+
+    .faq-question {
+      display: block;
+      padding: 15px 25px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #333;
+      background: #f0f0f0;
+      transition: background 0.3s;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      padding: 0 20px;
+      background: #fff;
+      transition: max-height 0.4s ease;
+    }
+
+    .faq-answer p {
+      padding: 15px 0;
+      margin: 0;
+      color: #555;
+    }
+
+    .faq-answer:target {
+      max-height: 100px;
+    }
+
+    .close {
+      text-align: right;
+      padding: 0 20px 10px;
+    }
+    .close a {
+      font-size: 14px;
+      color: #007BFF;
+      text-decoration: none;
+    }
+    .close a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 700px) {
+      .faq-container {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="faq-container">
+
+    <div class="faq-item">
+      <a href="#answer1" class="faq-question">What is HTML?</a>
+      <div id="answer1" class="faq-answer">
+        <p>HTML (HyperText Markup Language) is the standard language for creating web pages.</p>
+        <div class="close"><a href="#">Close</a></div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <a href="#answer2" class="faq-question">What is CSS?</a>
+      <div id="answer2" class="faq-answer">
+        <p>CSS (Cascading Style Sheets) is used to style and layout HTML elements.</p>
+        <div class="close"><a href="#">Close</a></div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <a href="#answer3" class="faq-question">What is JavaScript?</a>
+      <div id="answer3" class="faq-answer">
+        <p>JavaScript is a scripting language that enables interactive web pages and dynamic functionality.</p>
+        <div class="close"><a href="#">Close</a></div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <a href="#answer4" class="faq-question">What is a Responsive Website?</a>
+      <div id="answer4" class="faq-answer">
+        <p>A responsive website adapts its layout to different screen sizes, such as mobile, tablet, and desktop.</p>
+        <div class="close"><a href="#">Close</a></div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
